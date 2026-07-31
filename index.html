@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Studyious</title>
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <button class="collapse-btn" id="collapseBtn">
+        ☰
+    </button>
+
+
+    <div class="logo">
+
+        <h2> <span>Studious</span></h2>
+
+        <p>Get to studying, hoe 💕</p>
+
+    </div>
+
+
+    <nav>
+
+    <button class="nav-btn active" data-page="dashboard-page">
+        🏠 <span>Dashboard</span>
+    </button>
+
+    <button class="nav-btn" data-page="pomodoro-page">
+        ⏲ <span>Pomodoro</span>
+    </button>
+
+    <button class="nav-btn" data-page="goals-page">
+        ✅ <span>Daily Goals</span>
+    </button>
+
+    <button class="nav-btn" data-page="notes-page">
+        📝 <span>Notes</span>
+    </button>
+
+    <button class="nav-btn" data-page="reading-page">
+        📚 <span>Reading List</span>
+    </button>
+
+    </nav>
+
+</aside>
+
+
+
+
+
+<!-- MAIN CONTENT -->
+
+<main class="content">
+
+
+<!-- DASHBOARD PAGE -->
+
+<section id="dashboard-page" class="page active-page">
+
+
+<header class="dashboard-header">
+
+    <div>
+
+        <h1 id="greeting">
+            Good Evening 
+        </h1>
+
+        <p id="quote">
+            Let's make today productive.
+        </p>
+
+    </div>
+
+    <div class="live-clock">
+
+        <h2 id="clockTime">
+            00:00
+        </h2>
+
+        <p id="clockDate">
+            Monday
+        </p>
+
+    </div>
+
+</header>
+<button id="themeToggle" class="theme-toggle">🌙</button>
+<section class="stats-grid">
+
+    <div class="stat-card">
+
+        <h3>🎯 Goals</h3>
+
+        <h1 id="goalPercent">
+            0%
+        </h1>
+
+        <p>Completed Today</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>📝 Notes</h3>
+
+        <h1 id="notesCount">
+            0
+        </h1>
+
+        <p>Saved Notes</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>📚 Library</h3>
+
+        <h1 id="booksCount">
+            0
+        </h1>
+
+        <p>Books</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>🍅 Focus</h3>
+
+        <h1 id="pomodoroCount">
+            0
+        </h1>
+
+        <p>Sessions Today</p>
+
+    </div>
+
+</section>
+
+
+
+<section class="dashboard">
+
+
+<div class="card">
+
+<h2>Today's Goals</h2>
+<div id="dashboardGoals">
+    <p>No goals yet.</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+    <h2>Pomodoro</h2>
+
+    <h1 id="dashboardTimer">25:00</h1>
+
+    <p>Ready to focus?</p>
+
+    <div class="dashboard-pomodoro-buttons">
+
+        <button id="dashboardStart">Start</button>
+
+        <button id="dashboardPause">Pause</button>
+
+        <button id="dashboardReset">Reset</button>
+
+    </div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>Recent Notes</h2>
+<div id="dashboardNotes">
+
+<p>No notes yet.</p>
+
+</div>
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>Currently Reading</h2>
+ <div id="dashboardBooks">
+    <p>No books added.</p>
+
+ </div>
+
+
+</div>
+<div class="card">
+    <h2>🔥 Study Streak</h2>
+    <h1 id="streakCount">0</h1>
+    <p>Days in a row</p>
+    <div id="heatmapGrid" class="heatmap-grid"></div>
+</div>
+
+<div class="card">
+    <h2>📊 Weekly Focus</h2>
+    <div id="weeklyChart" class="weekly-chart"></div>
+</div>
+
+
+
+
+</section>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- POMODORO PAGE -->
+
+<!-- Pomodoro -->
+
+<section id="pomodoro-page" class="page">
+
+
+    <h1>
+        Pomodoro Timer
+    </h1>
+
+
+
+    <div class="pomodoro-card">
+
+
+        <div class="timer-circle">
+
+            <h2 id="timer">
+                25:00
+            </h2>
+
+        </div>
+
+
+
+        <p class="focus-text">
+            Stay focused hoe
+        </p>
+
+
+
+        <div class="timer-buttons">
+
+
+            <button id="startTimer">
+                Start
+            </button>
+
+
+            <button id="pauseTimer">
+                Pause
+            </button>
+
+
+            <button id="resetTimer">
+                Reset
+            </button>
+
+
+        </div>
+
+
+    </div>
+    <!-- Cute ladybugs -->
+     <!-- Grass decoration -->
+
+<!-- Bushy grass -->
+
+<div class="grass-area">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<div class="ladybug-area">
+
+    <div class="ladybug bug1">🐞</div>
+    <div class="ladybug bug2">🐞</div>
+    <div class="ladybug bug3">🐞</div>
+    <div class="ladybug bug4">🐞</div>
+    <div class="ladybug bug5">🐞</div>
+    <div class="ladybug bug6">🐞</div>
+    <div class="ladybug bug7">🐞</div>
+
+</div>
+
+
+
+</section>
+
+
+<!-- GOALS PAGE -->
+
+<section id="goals-page" class="page">
+
+
+<h1>
+Daily Goals
+</h1>
+
+
+
+
+<div class="card">
+
+
+
+<div class="goal-input">
+
+
+<input 
+type="text"
+id="goalInput"
+placeholder="What do you want to accomplish today?"
+>
+
+
+
+
+<button id="addGoal">
+
+Add
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<ul id="goalList">
+
+</ul>
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- NOTES PAGE -->
+
+
+<!-- NOTES -->
+
+<section id="notes-page" class="page">
+
+
+    <h1>
+        📝 Notes
+    </h1>
+
+
+
+    <div class="notes-header">
+
+        <p>
+            Keep your thoughts organized 🌸
+        </p>
+
+
+        <button id="newNoteBtn">
+            + New Note
+        </button>
+
+    </div>
+
+
+
+
+    <!-- Notes appear here -->
+
+    <div id="notesContainer">
+
+
+    </div>
+
+
+
+
+
+    <!-- Note Popup -->
+
+
+    <div id="noteModal" class="modal">
+
+
+        <div class="note-editor">
+
+
+            <h2>
+                Create Note ✨
+            </h2>
+
+
+
+            <input 
+            id="noteTitle"
+            type="text"
+            placeholder="Note title...">
+
+
+
+
+
+            <textarea
+            id="noteContent"
+            placeholder="Write your thoughts here...">
+            </textarea>
+
+
+
+
+
+            <div class="modal-buttons">
+
+
+                <button id="saveNoteBtn">
+                    Save
+                </button>
+
+
+                <button id="closeNoteBtn">
+                    Cancel
+                </button>
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- READING PAGE -->
+
+
+<!-- READING LIST -->
+
+<section id="reading-page" class="page">
+
+
+    <h1>Reading List</h1>
+
+
+
+    <p class="reading-subtitle">
+        Build your cozy personal library 🌸
+    </p>
+
+
+
+
+    <!-- Search Area -->
+
+
+    <div class="book-search-box">
+
+
+        <input
+        id="bookSearch"
+        type="text"
+        placeholder="Search for a book...">
+
+
+        <button id="searchBooksBtn">
+            🔍 Search
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- Search Results -->
+
+
+    <h2 class="section-title">
+        Search Results
+    </h2>
+
+
+
+    <div id="bookResults">
+
+
+    </div>
+
+
+
+
+
+
+
+    <!-- My Library -->
+
+
+    <h2 class="section-title">
+
+        My Library
+
+    </h2>
+
+
+
+
+    <div id="myLibrary">
+
+
+    </div>
+
+
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
